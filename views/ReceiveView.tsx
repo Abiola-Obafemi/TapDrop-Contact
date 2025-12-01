@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Download, UserPlus, Zap, ZapOff, RotateCcw } from 'lucide-react';
-import { downloadVCard } from '../services/vcardGenerator';
-import { Logo } from '../components/Logo';
+import { downloadVCard } from '../services/vcardGenerator.ts';
+import { Logo } from '../components/Logo.tsx';
 
 // Declare global for the script loaded in index.html
 declare const Html5QrcodeScanner: any;

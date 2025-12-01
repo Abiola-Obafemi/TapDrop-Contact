@@ -1,8 +1,7 @@
-
 import React, { useState, useRef } from 'react';
-import { ContactProfile, initialProfile } from '../types';
-import { processImage } from '../utils/image';
-import { Logo } from '../components/Logo';
+import { ContactProfile, initialProfile } from '../types.ts';
+import { processImage } from '../utils/image.ts';
+import { Logo } from '../components/Logo.tsx';
 import { Mail, Briefcase, ArrowRight, Camera, Upload, Smartphone } from 'lucide-react';
 
 interface WelcomeViewProps {

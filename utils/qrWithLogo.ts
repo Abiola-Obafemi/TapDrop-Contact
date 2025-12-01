@@ -1,5 +1,4 @@
-
-import { APP_LOGO_URL } from '../constants';
+import { APP_LOGO_URL } from '../constants.ts';
 
 // Declare QRious global from library
 declare const QRious: any;

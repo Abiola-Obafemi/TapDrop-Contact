@@ -1,6 +1,5 @@
-
 import React from 'react';
-import { ContactProfile, ShareSettings } from '../types';
+import { ContactProfile, ShareSettings } from '../types.ts';
 import { Smartphone, Mail, Globe, Linkedin, Instagram, Twitter, MapPin, Youtube, Ghost, Music, MessageSquare } from 'lucide-react';
 
 interface ProfileViewProps {

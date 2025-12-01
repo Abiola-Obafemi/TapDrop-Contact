@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from 'react';
-import { initialProfile, initialSettings, ContactProfile, ShareSettings } from './types';
-import { Navigation } from './components/Navigation';
-import { EditView } from './views/EditView';
-import { ProfileView } from './views/ProfileView';
-import { TapShareView } from './views/TapShareView';
-import { ReceiveView } from './views/ReceiveView';
-import { WelcomeView } from './views/WelcomeView';
+import { initialProfile, initialSettings, ContactProfile, ShareSettings } from './types.ts';
+import { Navigation } from './components/Navigation.tsx';
+import { EditView } from './views/EditView.tsx';
+import { ProfileView } from './views/ProfileView.tsx';
+import { TapShareView } from './views/TapShareView.tsx';
+import { ReceiveView } from './views/ReceiveView.tsx';
+import { WelcomeView } from './views/WelcomeView.tsx';
 
 function App() {
   const [activeTab, setActiveTab] = useState('home');

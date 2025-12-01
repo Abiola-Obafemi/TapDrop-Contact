@@ -1,6 +1,5 @@
-
 import React, { useState } from 'react';
-import { APP_LOGO_URL } from '../constants';
+import { APP_LOGO_URL } from '../constants.ts';
 import { Smartphone, Zap, Wifi } from 'lucide-react';
 
 interface LogoProps {

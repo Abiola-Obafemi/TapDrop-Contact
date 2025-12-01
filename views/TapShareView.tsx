@@ -1,10 +1,10 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { ContactProfile, ShareSettings } from '../types';
-import { generateLightVCard, generateFullVCard } from '../services/vcardGenerator';
+import { ContactProfile, ShareSettings } from '../types.ts';
+import { generateLightVCard, generateFullVCard } from '../services/vcardGenerator.ts';
 import { Wifi, AlertCircle, Share, X, QrCode, Smartphone } from 'lucide-react';
-import { Logo } from '../components/Logo';
-import { generateQrWithLogo } from '../utils/qrWithLogo';
-import { APP_LOGO_URL } from '../constants';
+import { Logo } from '../components/Logo.tsx';
+import { generateQrWithLogo } from '../utils/qrWithLogo.ts';
+import { APP_LOGO_URL } from '../constants.ts';
 
 interface TapShareViewProps {
   profile: ContactProfile;

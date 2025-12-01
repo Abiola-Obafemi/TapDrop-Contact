@@ -1,10 +1,9 @@
-
 import React, { useRef, useState } from 'react';
-import { ContactProfile, ShareSettings, ShareMode } from '../types';
-import { Toggle } from '../components/Toggle';
+import { ContactProfile, ShareSettings, ShareMode } from '../types.ts';
+import { Toggle } from '../components/Toggle.tsx';
 import { Settings, Save, Upload, Camera } from 'lucide-react';
-import { processImage } from '../utils/image';
-import { Logo } from '../components/Logo';
+import { processImage } from '../utils/image.ts';
+import { Logo } from '../components/Logo.tsx';
 
 interface EditViewProps {
   profile: ContactProfile;

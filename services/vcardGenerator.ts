@@ -1,4 +1,4 @@
-import { ContactProfile, ShareSettings } from '../types';
+import { ContactProfile, ShareSettings } from '../types.ts';
 
 // Helper to clean data
 const safe = (str: string) => (str || '').trim();

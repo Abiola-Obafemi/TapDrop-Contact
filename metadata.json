@@ -1,0 +1,7 @@
+{
+  "name": "TapDrop Contact",
+  "description": "Instantly share contact cards via QR or simulated Tap interactions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
